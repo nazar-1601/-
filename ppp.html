@@ -1,0 +1,96 @@
+<html>
+<head>
+  <title>gitar_monkey_акустичні_гітари</title>
+  <style>
+    body{
+      background: ivory;
+      font-family: Arial, sans-serif;
+      color: DarkKhaki;
+      text-align: center;
+      margin:0;
+      padding:0;
+    }
+
+    h1{
+      font-size:90px;
+      margin-top:30px;
+    }
+
+    hr{
+      width:50%;
+      margin:20px auto;
+      border:1px solid #999966;
+    }
+
+    /* Меню */
+    .menu{
+      display:inline-block;
+      font-size:40px;
+      padding:20px 80px; /* ширше */
+      background-color:#999966;
+      color:white;
+      text-decoration:none;
+      border-radius:15px;
+      margin:10px;
+      transition:0.3s;
+    }
+
+    .menu:hover{
+      background-color:#777755;
+      transform: scale(1.05);
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Контейнер для кнопок-гiтар */
+    .guitars{
+      display:flex;
+      justify-content:center;
+      flex-wrap: wrap;
+      gap:30px;
+      margin-top:50px;
+    }
+
+    /* Кнопки-гiтари */
+    .guitar{
+      width:1200px; /* 3 рази ширше від 400px */
+      height:300px;
+      background:#999966;
+      color:white;
+      font-size:30px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:30px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .guitar:hover{
+      transform: scale(1.05) rotate(-2deg);
+      background-color:#777755;
+      box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Електро гітари 🎸</h1>
+<hr>
+
+<!-- Меню -->
+<div>
+  <a href="index.html" class="menu">Головна</a>
+  <a href="contact.html" class="menu">Каталог</a>
+</div>
+
+<!-- Кнопки-гiтари -->
+<div class="guitars">
+  <a href="електро 1.html" class="guitar">Cort G110</a>
+  <a href="електро 2.html" class="guitar">Fender Standard Stratocaster LRL</a>
+  <a href="електро 3.html" class="guitar">Gibson Les Paul</a>
+</div>
+
+</body>
+</html>

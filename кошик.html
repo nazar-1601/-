@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Кошик | Monkey-Guitar🐵</title>
+</head>
+
+<body text="#999966" style="background: ivory; font-family: Arial, sans-serif;">
+
+  <h1 style="text-align: center; font-size: 95px; margin-bottom: 4px;">
+    <b>Monkey-Guitar🐵</b>
+  </h1>
+  <hr style="border: 1px solid Arial; width: 50%; margin-bottom: 8px auto;">
+
+  <center style="margin-top: 30px;">
+    <a href="index.html"
+       style="display:inline-block; font-size:40px; padding:15px 40px; background-color:#999966; color:white; text-decoration:none; border-radius:50px; margin:10px;">
+       Головна
+    </a>
+    <a href="contact.html"
+       style="display:inline-block; font-size:40px; padding:15px 40px; background-color:#999966; color:white; text-decoration:none; border-radius:50px; margin:10px;">
+       Каталог
+    </a>
+  </center>
+
+  <h2 style="text-align:center; font-size:50px; margin-top:60px;">Ваш кошик</h2>
+
+  <div id="cart-items" style="max-width:700px; margin:50px auto; font-size:22px;"></div>
+
+  <div id="cart-total" style="text-align:center; font-size:28px; margin-top:30px;"></div>
+
+  <div style="text-align:center; margin-top:40px;">
+    <h3>Введіть свої дані для покупки</h3>
+    <input type="text" id="name" placeholder="Ім'я" style="padding:10px; font-size:18px; margin:5px;">
+    <input type="text" id="phone" placeholder="Телефон" style="padding:10px; font-size:18px; margin:5px;">
+    <br>
+    <button onclick="buyItems()" style="padding:15px 40px; background-color:#999966; color:white; border:none; border-radius:50px; font-size:25px; margin-top:10px;">
+      Купити
+    </button>
+  </div>
+
+  <hr style="border: 1px solid Arial; width: 50%; margin: 50px auto 10px;">
+  <center>
+    <p style="font-size:15px;">Ми знаходимось на вул. Ліпова, 12, м. Тернопіль, Україна</p>
+    <p style="font-size:15px;">E-mail: monkeyguitar.shop@gmail.com</p>
+    <p style="font-size:15px;">Контакт: +38 (067) 123-45-67</p>
+    <p style="font-size:15px;">Контакт: +38 (073) 987-65-43</p>
+  </center>
+
+  <script>
+    // завантаження товарів з localStorage
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    function updateCart() {
+      const cartContainer = document.getElementById('cart-items');
+      const totalContainer = document.getElementById('cart-total');
+      cartContainer.innerHTML = '';
+
+      if (cart.length === 0) {
+        cartContainer.innerHTML = '<p style="text-align:center;">Кошик порожній</p>';
+        totalContainer.innerHTML = '';
+        return;
+      }
+
+      let total = 0;
+
+      cart.forEach((item, index) => {
+        total += item.price;
+        cartContainer.innerHTML += `
+          <div style="border:2px solid #999966; border-radius:15px; padding:15px; margin:15px 0; display:flex; align-items:center; justify-content:space-between;">
+            <div>
+              <strong>${item.name}</strong><br>
+              ${item.price} грн
+            </div>
+            <button onclick="removeItem(${index})"
+              style="padding:10px 20px; background-color:#999966; color:white; border:none; border-radius:30px; font-size:18px;">
+              Видалити
+            </button>
+          </div>
+        `;
+      });
+
+      totalContainer.innerHTML = `<b>Загальна сума: ${total} грн</b>`;
+      localStorage.setItem('cart', JSON.stringify(cart));
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      updateCart();
+    }
+
+    function buyItems() {
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+
+      if (!name || !phone) {
+        alert('Будь ласка, заповніть усі поля!');
+        return;
+      }
+
+      alert(`Дякуємо, ${name}! Ми зв'яжемось з вами за номером ${phone}.`);
+      cart = [];
+      localStorage.removeItem('cart');
+      updateCart();
+    }
+
+    updateCart();
+  </script>
+
+</body>
+</html>

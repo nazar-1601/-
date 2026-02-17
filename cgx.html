@@ -1,0 +1,99 @@
+<html>
+<head>
+  <title>gitar_monkey_бас_гітари</title>
+  <style>
+    body{
+      background: ivory;
+      font-family: Arial, sans-serif;
+      color: DarkKhaki;
+      text-align: center;
+      margin:0;
+      padding:0;
+    }
+
+    h1{
+      font-size:90px;
+      margin-top:30px;
+    }
+
+    hr{
+      width:50%;
+      margin:20px auto;
+      border:1px solid #999966;
+    }
+
+    /* Меню */
+    .menu{
+      display:inline-block;
+      font-size:40px;
+      padding:20px 80px; /* ширші кнопки */
+      background-color:#999966;
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      margin:10px;
+      transition:0.3s;
+    }
+
+    .menu:hover{
+      background-color:#777755;
+      transform: scale(1.05);
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Контейнер для карток */
+    .products{
+      display:flex;
+      justify-content:center;
+      flex-wrap: wrap;
+      gap:30px;
+      margin-top:50px;
+    }
+
+    /* Картки-гiтари */
+    .guitar{
+      width:1050px;       /* ширші картки (3x від 350px) */
+      height:400px;
+      background:#999966;
+      color:white;
+      font-size:25px;
+      border-radius:30px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-decoration:none;
+      transition:0.3s;
+      overflow:hidden;
+    }
+
+    .guitar:hover{
+      transform: scale(1.05) rotate(-2deg);
+      background-color:#777755;
+      box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Бас гітари 🎸</h1>
+<hr>
+
+<!-- Меню -->
+<div>
+  <a href="index.html" class="menu">Головна</a>
+  <a href="contact.html" class="menu">Каталог</a>
+</div>
+
+<!-- Контейнер для бас-гітар -->
+<div class="products">
+
+  <a href="бас 1.html" class="guitar">Cort Action Bass Plus</a>
+  <a href="бас 2.html" class="guitar">Yamaha TRBX174</a>
+  <a href="бас 3.html" class="guitar">Ibanez GSR200</a>
+
+</div>
+
+</body>
+</html>

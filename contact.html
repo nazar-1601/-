@@ -1,0 +1,96 @@
+<html>
+<head>
+<title>gitar_monkey_каталог</title>
+
+<style>
+
+
+body{
+  background: ivory;
+  font-family: Arial, sans-serif;
+  color: DarkKhaki;
+  animation: fadePage 1.2s ease;
+}
+
+
+@keyframes fadePage{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+
+h1{
+  text-align:center;
+  font-size:90px;
+  animation: slideDown 1s ease;
+}
+
+
+@keyframes slideDown{
+  from{transform: translateY(-50px); opacity:0;}
+  to{transform: translateY(0); opacity:1;}
+}
+
+.menu{
+  display:block;
+  font-size:45px;
+  text-decoration:none;
+  background-color:#999966;
+  color:white;
+  padding:20px;
+  margin-bottom:20px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+}
+
+
+.menu:hover{
+  background-color:#777755;
+  transform: translateX(10px) scale(1.05);
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+img{
+  width:600px;
+  border:3px solid black;
+  border-radius:10px;
+  transition:0.5s;
+}
+
+
+img:hover{
+  transform: rotate(3deg) scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Каталог 🙈</h1>
+<hr style="width:50%; margin:20px auto;">
+
+<table width="100%">
+<tr>
+
+<td style="width:50%; vertical-align: top; padding-left:50px;">
+
+<a href="index.html" class="menu">Головна</a>
+<a href="gpr.html" class="menu">Акустичні гітари</a>
+<a href="ppp.html" class="menu">Електро гітари</a>
+<a href="cgx.html" class="menu">Бас гітари</a>
+<a href="jjgl.html" class="menu">Укулелі</a>
+
+</td>
+
+<td style="width:50%; text-align:right; padding-right:50px;">
+<img src="мавпаз гітарою.png" alt="Мавпа з гітарою">
+</td>
+
+</tr>
+</table>
+
+</body>
+</html>
